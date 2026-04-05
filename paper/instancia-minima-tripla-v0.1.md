@@ -8,7 +8,7 @@
 **Filiação:** Instituto PCIHᶟ — Polymath Cyborg Intelligence Human-Augmented Institute for Science & Technology; Beit Or Ein Sof / Dār Nūr al-Azal Research Project; Lexiograph Deep Design  
 **Licença:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
 **Versão:** V0.1 — working paper  
-**Zenodo DOI:** [a ser atribuído no upload]  
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.19431553  
 **GitHub:** [repositório a ser configurado com integração Zenodo]  
 **Data:** Abril 2026  
 

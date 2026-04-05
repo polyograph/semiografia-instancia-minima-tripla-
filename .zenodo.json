@@ -21,6 +21,7 @@
   "publication_type": "workingpaper",
   "language": "por",
   "version": "0.1",
+  "doi": "10.5281/zenodo.19431553",
   "notes": "Working paper em versionamento contínuo. Cada git tag gera DOI próprio via integração Zenodo-GitHub. Seções marcadas [v0.2] indicam incompletude declarada — não omissões.",
   "communities": [
     {"identifier": "semiotics"},

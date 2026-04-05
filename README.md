@@ -40,7 +40,7 @@ em devir.
 
 | Versão | DOI | Data | Mudanças |
 |--------|-----|------|----------|
-| V0.1 | [Zenodo — atribuir após tag] | Abril 2026 | Versão inaugural |
+| V0.1 | [10.5281/zenodo.19431553](https://doi.org/10.5281/zenodo.19431553) | Abril 2026 | Versão inaugural |
 
 ## Fluxo metodológico
 
