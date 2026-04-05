@@ -1,0 +1,30 @@
+{
+  "title": "Instância Mínima Tripla: o gesto de escrita como fundamento pré-sistemático da polissemia constitutiva",
+  "description": "Working paper V0.1. Apresenta e teoriza um caso empírico de polissemia constitutiva emergente — um único gesto de escrita cursiva co-instanciando simultaneamente ⟨2⟩, ⟨l⟩ e ⟨h⟩ — em diálogo com Peirce, Leroi-Gourhan, tradições caligráficas sufis e zen-budistas. Propõe o Design-Driven Thought First (DDTF) como epistemologia de design e a extensão criptográfica C-DDTF com contribuições teóricas originais: colapso semiótico de mecanismos, diversidade de modos de falha semiótica, e proof of enculturation as categoria distinta de proof of personhood.",
+  "creators": [
+    {
+      "name": "Machado, Guilherme Gonçalves",
+      "affiliation": "Instituto PCIHᶟ; Beit Or Ein Sof / Dār Nūr al-Azal Research Project; Lexiograph Deep Design"
+    }
+  ],
+  "keywords": [
+    "Semiografia", "polissemia constitutiva", "gesto de escrita",
+    "Peirce", "Design-Driven Thought First", "DDTF", "C-DDTF",
+    "design não-canônico", "caligrafia sufi", "Ibn Arabi", "Kūkai",
+    "ensō", "fuzzy commitment", "hermeneutic policy",
+    "proof of enculturation", "diversidade de modos de falha semiótica",
+    "colapso semiótico de mecanismos", "comunidade hermenêutica",
+    "GuruDev", "Lexiograph"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "language": "por",
+  "version": "0.1",
+  "notes": "Working paper em versionamento contínuo. Cada git tag gera DOI próprio via integração Zenodo-GitHub. Seções marcadas [v0.2] indicam incompletude declarada — não omissões.",
+  "communities": [
+    {"identifier": "semiotics"},
+    {"identifier": "design-research"},
+    {"identifier": "cryptography"}
+  ]
+}
